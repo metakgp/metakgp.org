@@ -101,7 +101,7 @@
         "name": "iitkgp-erp-login-rs",
         "description": "ERP login package in Rust cuz why not. It is also blazingly fast! \ud83d\ude80",
         "stars": 0,
-        "forks": 2,
+        "forks": 3,
         "language": [
             "Rust"
         ],
