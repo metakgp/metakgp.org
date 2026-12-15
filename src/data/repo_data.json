@@ -35,7 +35,7 @@
         "name": "iqps-go",
         "description": "Search for question papers when the library can't save you.",
         "stars": 33,
-        "forks": 23,
+        "forks": 24,
         "language": [
             "Rust",
             "TypeScript",
@@ -46,7 +46,7 @@
     {
         "name": "mftp",
         "description": "(My Freakin Training & Placements) CDC noticeboard scraper",
-        "stars": 45,
+        "stars": 44,
         "forks": 49,
         "language": [
             "Python"
@@ -110,7 +110,7 @@
     {
         "name": "iitkgp-erp-login-pypi",
         "description": "The only python package you will ever need to implement login process in ERP for IIT-KGP",
-        "stars": 29,
+        "stars": 30,
         "forks": 8,
         "language": [
             "Python"
@@ -131,7 +131,7 @@
         "name": "societytable",
         "description": "A periodic table of the KGPian societies. Originally created by TSA.",
         "stars": 2,
-        "forks": 7,
+        "forks": 6,
         "language": [
             "TypeScript"
         ],
