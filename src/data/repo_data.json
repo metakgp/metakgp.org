@@ -35,7 +35,7 @@
         "name": "iqps-go",
         "description": "Search for question papers when the library can't save you.",
         "stars": 33,
-        "forks": 27,
+        "forks": 28,
         "language": [
             "Rust",
             "TypeScript",
@@ -224,7 +224,7 @@
     {
         "name": "kronos",
         "description": "A webapp to serve past year grade distributions of IIT KGP students, for IIT KGP students",
-        "stars": 7,
+        "stars": 6,
         "forks": 5,
         "language": [
             "Python"
