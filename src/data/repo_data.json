@@ -34,7 +34,7 @@
     {
         "name": "iqps-go",
         "description": "Search for question papers when the library can't save you.",
-        "stars": 33,
+        "stars": 34,
         "forks": 28,
         "language": [
             "Rust",
